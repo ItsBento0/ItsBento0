@@ -39,9 +39,6 @@ A modular collection of interconnected components for game engine development.
 ### [TinyShell](https://github.com/ItsBento0/TinyShell)
 A lightweight shell implementation written in C.
 
-### [TubeAndChill](https://github.com/ItsBento0/TubeAndChill)
-A browser extension for Firefox and Chrome that adds useful features to YouTube.
-
 ### [DataStructureCollection](https://github.com/ItsBento0/DataStructureCollection)
 A collection of data structures implemented from scratch in C.
 

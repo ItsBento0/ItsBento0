@@ -36,9 +36,6 @@ A chess engine and chess game implementation written in C++.
 ### [NotAGameEngine](https://github.com/ItsBento0/NotAGameEngine)
 A modular collection of interconnected components for game engine development.
 
-### [TinyShell](https://github.com/ItsBento0/TinyShell)
-A lightweight shell implementation written in C.
-
 ### [DataStructureCollection](https://github.com/ItsBento0/DataStructureCollection)
 A collection of data structures implemented from scratch in C.
 

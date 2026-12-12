@@ -33,8 +33,8 @@ I enjoy building software independently, exploring how things work under the hoo
 ### [Matepp](https://github.com/ItsBento0/Matepp)
 A chess engine and chess game implementation written in C++.
 
-### [NotAGameEngine](https://github.com/ItsBento0/NotAGameEngine)
-A modular collection of interconnected components for game engine development.
+### [Visualizers](https://github.com/ItsBento0/Visualizers)
+A collection of visual projects for algorithms and other concepts.
 
 ### [DataStructureCollection](https://github.com/ItsBento0/DataStructureCollection)
 A collection of data structures implemented from scratch in C.

@@ -20,7 +20,7 @@ I enjoy building software independently, exploring how things work under the hoo
 - C++
 - Python
 - SQL
-- JavaScript / TypeScript
+- JavaScript
 
 **Other Technologies**
 - Git & GitHub
